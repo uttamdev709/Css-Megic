@@ -1,0 +1,11 @@
+body{
+    padding: 100px;
+
+}
+.card{
+    border: 2px solid;
+    padding: 10px;
+}
+.card:has(input:checked){
+    background-color: aquamarine;
+}
